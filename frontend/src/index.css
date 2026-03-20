@@ -1,38 +1,62 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
 
 :root {
-  --bg-color: #f8fafc;
-  --surface-color: #ffffff;
-  --text-primary: #0f172a;
-  --text-secondary: #64748b;
-  --primary-color: #6366f1;
-  --primary-hover: #4f46e5;
-  --success-color: #10b981;
-  --success-bg: #d1fae5;
-  --danger-color: #ef4444;
-  --danger-bg: #fee2e2;
+  /* Veritas Design System Tokens */
+  --bg-color: #f7f9fb;
+  --surface-color: #f7f9fb;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f2f4f6;
+  --surface-container: #eceef0;
+  --surface-container-high: #e6e8ea;
+  --surface-container-highest: #e0e3e5;
+  
+  --text-primary: #191c1e; /* on-surface */
+  --text-secondary: #464555; /* on-surface-variant */
+  
+  --primary-color: #3525cd;
+  --primary-container: #4f46e5;
+  --on-primary: #ffffff;
+  --primary-hover: #2a1da3;
+  
+  --secondary: #006c49;
+  --secondary-container: #6cf8bb;
+  
+  --tertiary: #960014;
+  --tertiary-container: #bc1d25;
+  
+  --success-color: #006c49; /* secondary */
+  --success-bg: #6cf8bb;
+  --danger-color: #ba1a1a; /* error */
+  --danger-bg: #ffdad6; /* error-container */
   --warning-color: #f59e0b;
   --warning-bg: #fef3c7;
-  --border-color: #e2e8f0;
+  
+  --border-color: rgba(199, 196, 216, 0.5); /* outline-variant */
+  --outline-variant: #c7c4d8;
   
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
   --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-  --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.4);
+  --shadow-glow: 0 12px 32px rgba(25, 28, 30, 0.06); /* Atmospheric shadow */
   
-  --radius-md: 0.5rem;
+  --radius-md: 0.75rem;
   --radius-lg: 1rem;
   --radius-xl: 1.5rem;
 }
 
 [data-theme="dark"] {
-  --bg-color: #0f172a;
-  --surface-color: #1e293b;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --border-color: #334155;
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --bg-color: #0e0e0e;
+  --surface-color: #0e0e0e;
+  --surface-container-lowest: #000000;
+  --surface-container-low: #131313;
+  --surface-container: #191919;
+  --surface-container-high: #1f1f1f;
+  --surface-container-highest: #262626;
+  
+  --text-primary: #ffffff;
+  --text-secondary: #ababab;
+  --border-color: rgba(72, 72, 72, 0.5);
+  --outline-variant: #484848;
 }
 
 * {
@@ -42,7 +66,7 @@
 }
 
 body {
-  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   background-color: var(--bg-color);
   color: var(--text-primary);
   line-height: 1.5;

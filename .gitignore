@@ -35,3 +35,10 @@ Thumbs.db
 # IDEs
 .vscode/
 .idea/
+
+# ML Weights and Datasets
+*.pt
+*.zip
+*.pkl
+*.bin
+*.safetensors
